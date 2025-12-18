@@ -1,0 +1,7 @@
+{
+  "name": "NutriScan AI",
+  "description": "Умный анализатор калорий и нутриентов по фотографии блюда с использованием Gemini Vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
